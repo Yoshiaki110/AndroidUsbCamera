@@ -29,9 +29,13 @@ android {
 }
 
 dependencies {
-    implementation 'com.github.pedroSG94.RootEncoder:library:2.6.6'
-    implementation 'com.github.pedroSG94.RootEncoder:extra-sources:2.6.6'
-    implementation 'com.github.pedroSG94.RootEncoder:common:2.6.6'
+    //implementation 'com.github.pedroSG94.RootEncoder:library:2.6.6'
+    //implementation 'com.github.pedroSG94.RootEncoder:extra-sources:2.6.6'
+    //implementation 'com.github.pedroSG94.RootEncoder:common:2.6.6'
+    implementation files('libs/library-2.6.6.aar')
+    implementation files('libs/extra-sources-2.6.6.aar')
+    implementation files('libs/common-2.6.6.aar')
+    implementation files('libs/encoder-2.6.6.aar')
 
     implementation libs.appcompat
     implementation libs.material
